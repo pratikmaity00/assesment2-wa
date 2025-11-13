@@ -1,0 +1,376 @@
+/* Lato Font Import */
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primaryColor: #021c49;
+  --secondaryColor: #30a8de;
+  --darkBlue: #02132f;
+}
+body {
+  font-family: "Lato", sans-serif;
+  font-size: 18px;
+}
+
+/* common elements */
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  /* object-fit: cover; */
+}
+h1 {
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 12px;
+  margin-bottom: 30px;
+}
+h2 {
+  line-height: 1.3;
+  letter-spacing: 12px;
+  font-weight: 400;
+  font-size: 37px;
+  color: white;
+  margin-bottom: 16px;
+}
+h3 {
+  color: white;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 12px;
+  margin-bottom: 16px;
+}
+p {
+  font-weight: 400;
+}
+
+/* Common class */
+.container {
+  max-width: 1460px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.row {
+  margin: 0 -15px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.col {
+  padding: 0 15px;
+}
+.col-25 {
+  width: 25%;
+}
+.col-33 {
+  width: 33.33%;
+}
+
+.col-50 {
+  width: 50%;
+}
+
+.common-padding {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.normal-btn {
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  padding: 17px 38px;
+  border-radius: 36px;
+  background-color: var(--secondaryColor);
+  border: 1px solid transparent;
+  transition: border-color 0.3s linear, color 0.3s linear,
+    background-color 0.3s linear;
+}
+.normal-btn:hover {
+  border-color: white;
+  color: var(--secondaryColor);
+  background-color: transparent;
+}
+.border-btn {
+  color: var(--darkBlue);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  padding: 17px 38px;
+  border-radius: 30px;
+  border: 1px solid var(--darkBlue);
+  transition: border-color 0.3s linear, color 0.3s linear,
+    background-color 0.3s linear;
+}
+.border-btn:hover {
+  background-color: white;
+  border-color: transparent;
+  color: var(--primaryColor);
+}
+.commonCard {
+  padding: 35px;
+  max-width: 467px;
+  width: 100%;
+  border-radius: 21px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--primaryColor);
+  padding: 6px 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navLinks {
+  display: flex;
+  align-items: center;
+}
+.navLinks ul {
+  display: flex;
+}
+.navbutton a {
+  margin-left: 40px;
+}
+.navLinks ul li a {
+  color: white;
+  letter-spacing: 5px;
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 55px;
+  transition: color 0.2s linear;
+}
+.navLinks ul li a:hover {
+  color: var(--secondaryColor);
+}
+
+/* Banner */
+.banner {
+  height: calc(100vh - 112px);
+  background-image: url("../images/banner-rightPart.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.bannerText p:first-child {
+  font-size: 27px;
+  letter-spacing: 23px;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+.bannerText p:nth-child(3) {
+  font-size: 43px;
+  letter-spacing: 6px;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+.bannerText a {
+  margin-right: 17px;
+}
+.banner .container {
+  height: 100%;
+  padding-left: 22px;
+  display: flex;
+  align-items: center;
+}
+
+/* About */
+.about {
+  background-image: url("../images/about-image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 83px 0;
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.about-content > p {
+  color: var(--darkBlue);
+  line-height: 1.3;
+  letter-spacing: 12px;
+  font-size: 26px;
+  max-width: 790px;
+  width: 100%;
+  margin-right: 70px;
+  margin-bottom: 40px;
+}
+.about .card {
+  max-width: 662px;
+  width: 100%;
+  background-color: var(--primaryColor);
+  padding: 63px;
+  border-radius: 25px;
+}
+.card p {
+  color: white;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.card a {
+  margin-top: 16px;
+}
+
+/* Service */
+.service-section {
+  background-color: var(--primaryColor);
+}
+/* .service-section .container {
+    display: flex;
+    
+} */
+.service-section .left {
+  flex-direction: column;
+}
+.serviceCard {
+  background: linear-gradient(to bottom, #2863ca, #0744ae);
+  margin-bottom: 30px;
+}
+
+.serviceCard figure {
+  margin-bottom: 14px;
+}
+.serviceCard p {
+  color: white;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+.serviceCard a {
+  font-size: 16px;
+  color: white;
+  font-weight: 400;
+  line-height: 1;
+}
+.service {
+  margin-top: 90px;
+}
+.service p {
+  color: white;
+  line-height: 1.8;
+  margin-bottom: 38px;
+}
+.service .border-btn {
+  border-color: white;
+  color: white;
+}
+.service .border-btn:hover {
+  background-color: var(--secondaryColor);
+  border-color: transparent;
+}
+
+/* reviews */
+.review h3 {
+    color: var(--darkBlue);
+    text-align: center;
+}
+.review h2 {
+    color: var(--darkBlue);
+    text-align: center;
+}
+.review > p {
+  text-align: center;
+}
+.testimonalCard {
+  margin-top: 55px;
+  background-color: white;
+  box-shadow: 0 0 4px 0 rgb(158, 157, 157);
+}
+.testimonalCard ul {
+  display: flex;
+  margin-bottom: 16px;
+}
+.testimonalCard .imagediv {
+  display: flex;
+  justify-content: space-between;
+}
+.testimonalCard p {
+  margin-bottom: 20px;
+}
+.buttondiv {
+  margin-top: 75px;
+  text-align: center;
+}
+.buttondiv a {
+  margin-right: 20px;
+}
+
+/* book  */
+.book {
+  background-image: url("../images/book-image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 25px;
+  min-height: 358px;
+}
+.book {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+  padding: 74px;
+}
+.content {
+  max-width: 775px;
+  width: 100%;
+}
+.book .content p {
+  color: white;
+  margin-bottom: 30px;
+  line-height: 1.8;
+  letter-spacing: 12px;
+}
+.content a {
+  border-color: white;
+  color: white;
+}
+
+/* footer */
+footer {
+  margin-top: 150px;
+  background-color: var(--primaryColor);
+  padding-top: 144px;
+  padding-bottom: 44px;
+}
+footer .foot-container {
+  display: flex;
+  gap: 45px;
+}
+footer p,
+a {
+  color: white;
+}
+footer p {
+  margin-bottom: 30px;
+  line-height: 1.3;
+  letter-spacing: 5px;
+  font-size: 26px;
+}
+footer ul li {
+  margin-bottom: 10px;
+}
+.hr {
+  margin-top: 40px;
+  border-bottom: 1px solid #274c8e;
+}
+footer p:last-child {
+  margin-top: 40px;
+  font-size: 16px;
+  text-align: center;
+}
